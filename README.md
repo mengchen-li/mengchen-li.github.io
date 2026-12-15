@@ -1,83 +1,37 @@
-# academic-homepage
+<h1 align="center">Mengchen Li</h1>
 
-![Preview](assets/images/etc/preview.png)
+<p align="center">
+  <img src="assets/images/photos/mengchen-portrait.jpg" alt="Mengchen Li" width="160"><br>
+  M.S.Ed. student in Education Policy and in Learning Sciences and Technologies<br>
+  Graduate School of Education, University of Pennsylvania
+</p>
 
-[![pages-build-deployment](https://github.com/luost26/academic-homepage/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/luost26/academic-homepage/actions/workflows/pages/pages-build-deployment)
-[![Hits](https://hits.sh/github.com/luost26/academic-homepage.svg?view=today-total)](https://hits.sh/github.com/luost26/academic-homepage/)
-[![GitHub stars](https://img.shields.io/github/stars/luost26/academic-homepage)](https://github.com/luost26/academic-homepage)
-[![GitHub forks](https://img.shields.io/github/forks/luost26/academic-homepage)](https://github.com/luost26/academic-homepage/forks)
-<!--[![W3C Validation](https://img.shields.io/w3c-validation/html?targetUrl=https%3A%2F%2Fluost26.github.io%2Facademic-homepage)](https://validator.nu/?doc=https%3A%2F%2Fluost26.github.io%2Facademic-homepage)-->
+<p align="center">
+  <a href="https://mengchen-li.github.io/"><b>Visit my website</b></a> ·
+  <a href="https://mengchen-li.github.io/publications"><b>Publications</b></a> ·
+  <a href="https://mengchen-li.github.io/portfolio"><b>Portfolio</b></a> ·
+  <a href="https://mengchen-li.github.io/assets/files/Mengchen_Li_CV_20261113.pdf"><b>CV (PDF)</b></a>
+</p>
 
-A GitHub Pages (Jekyll) template for personal academic website. Click [here](https://luost.me/academic-homepage/) to see the demo.
+This repository holds the source of my personal academic website, **[mengchen-li.github.io](https://mengchen-li.github.io/)**.
 
-## User Community
+## About me
 
-[🏡](https://luost.me/)
-[:star:](https://cch1999.github.io/)
-[:star:](https://kyrrego.github.io/)
-[:star:](https://ced3-han.github.io/)
-[:star:](https://lihengchen.com/)
-[:star:](https://hpwang-whu.github.io/)
-[:star:](https://zhang-yingyi.github.io/)
-[:star:](https://wby24.github.io/)
-[:star:](https://pengfeixu.com/)
-[:star:](https://boqiuphd.github.io/)
-[:star:](https://www.huabing.li/)
-[:star:](https://xiecuiying.github.io/)
-[:star:](https://hannyang.github.io/)
-[:star:](https://king-play.github.io/)
-[🤖](https://andrewcwlee.github.io)
-[:star:](https://laiyao1.github.io)
-[🌜](https://tmsultan.github.io)
-[🚀](https://zaxguo.github.io)
-[:gemini:](https://hongyang-du.github.io)
-[:star:](https://thuanz123.github.io)
-[🧬](https://gdalba.github.io/)
-[:star:](https://yhhan.com/)
-[🌔](https://chen-huaneng.github.io/academic)
-[🌏](https://lin-shengxiang.github.io/)
-[:star:](https://jwklee.github.io/)
+I am a master's student at the University of Pennsylvania, double majoring in Education Policy and in Learning Sciences and Technologies. My undergraduate degree is in English linguistics from Renmin University of China. I study how artificial intelligence can support both learners and teachers, and I design and build learning tools that keep the learner's own thinking at the center.
 
-:hugs: Feel free to tell us if you are using this template for your website by creating an issue [here](https://github.com/luost26/academic-homepage/issues/new?assignees=&labels=&projects=&template=user-report.md&title=I+am+using+this+template%21).
+My research interests include artificial intelligence in education, technology-enhanced language learning, AI literacy and teacher education.
 
-### Acknowledgements
+## Learning technologies I have designed and built
 
-The improvements of this template have been inspired by the customizations and feedbacks from the following users:
-- :star: [onethousandwu.com](https://onethousandwu.com/): increased corner radius [[Repo]](https://github.com/oneThousand1000/oneThousand1000.github.io)
-- :star: [shiwonkim.github.io](https://shiwonkim.github.io/): two-column main page layout [[Repo]](https://github.com/shiwonkim/shiwonkim.github.io)
-- :star: [yqxie99.github.io](https://yqxie99.github.io/): blog feature [[Repo]](https://github.com/YQXie99/YQXie99.github.io/tree/feat/add_blog_page)
+| Project | What it is | Links |
+|---|---|---|
+| **Cogito** | An AI-assisted learning environment in which learners predict, investigate, represent, reflect on and transfer a concept before and alongside AI help. Built for EDUC 6144 Learning Sciences at Penn, Spring 2026. | [Live site](https://cogito-learn.vercel.app/) · [Code and design notes](https://github.com/mengchen-li/cogito) |
+| **Silver Pine** | A 60-minute classroom learning game for grades 6–8 in which teams train an image classifier, audit another team's model and decide how people should rely on it. Built for EDUC 5162 at Penn, Fall 2026. | [Live site](https://silverpine-kappa.vercel.app/) · [Code and design notes](https://github.com/mengchen-li/silverpine) |
+| **CoursePilot** | A course-management web platform for college students, built by a five-person team in the IBM SkillsBuild AI Experiential Learning Lab, Fall 2026. I developed the Study Assistant module for students who speak English as a second language. | [Team repository](https://github.com/hanxiao710-blip/CoursePilot) |
 
-## Need Help?
+More projects, papers and writing samples are on the [Portfolio](https://mengchen-li.github.io/portfolio) page of my website.
 
-If you run into **any** issues while using this template, or have suggestions for improvements, please don't hesitate to create an issue [here](https://github.com/luost26/academic-homepage/issues/new).
+## Contact
 
-### FAQs
-
-- [Need blogging feature?](https://github.com/luost26/academic-homepage/issues/13#issuecomment-2646371324)
-- [How to show citation count for papers?](https://github.com/luost26/academic-homepage/issues/29#issuecomment-3222496187)
-
-
-## Getting Started
-
-1. First, click the "Use this template" button to create a new repository. The name of the repository should be `<your-github-username>.github.io` (click [here](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites) to learn more about naming a GitHub Pages repository).
-
-### Running Locally (Debug & Preview)
-
-2. Follow the **step 1** and **step 2** of the instruction [here](https://jekyllrb.com/docs/) to install prerequisites and jekyll.
-
-3. Clone your forked repository to your local machine.
-
-4. Run the following command in the root directory of the repository:
-
-   ```bash
-   bundle exec jekyll serve
-   ```
-
-5. Browse to the displayed URL to see the website.
-
-### Deploying to GitHub Pages
-
-2. Go to the repository settings and enable GitHub Pages. Detailed instructions can be found [here](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#creating-your-site).
-
-3. Navigate to your created website, and follow the instructions displayed on the homepage (if any) to finalize the setup.
-
+- Email: mcli@upenn.edu
+- GitHub: [@mengchen-li](https://github.com/mengchen-li)
