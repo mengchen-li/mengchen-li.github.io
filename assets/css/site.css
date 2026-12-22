@@ -251,3 +251,4 @@ header a{padding:9px 5px;font-size:15px}
 .prose h3{font-size:26px;margin:1.4em 0 .5em}
 .prose blockquote{margin:1.4em 0;padding:4px 0 4px 24px;border-left:3px solid var(--hot);color:var(--mut)}
 .prose a{text-decoration-color:var(--hot);text-decoration-thickness:2px}
+[tabindex="-1"]:focus{outline:none}
