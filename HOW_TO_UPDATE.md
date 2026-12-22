@@ -18,7 +18,7 @@
 | 加作品 | `_templates/portfolio.md` | `_portfolio/`，PDF 放 `assets/files/portfolio/` |
 | 加作品并放上首页 | `_templates/portfolio-homepage.md` | `_portfolio/`，截图放 `assets/images/portfolio/` |
 | 加相册 | `_templates/gallery.md` | `_gallery/` 里的 `travel`、`life` 或 `pet`，照片放 `assets/images/gallery/` |
-| 加新闻 | `_templates/news.md` | `_news/` |
+| 加新闻 | `_templates/news.md` | `_news/`，首页只显示最新 4 条，更早的自动进 News 页面 |
 | 改首页文字 | 不用模板 | `_data/home.yml` |
 | 改经历、奖项、换简历 | 不用模板 | `_data/profile.yml` |
 | 给首页相机加照片 | 不用模板 | 风景放 `assets/images/home/camera-scenery/`，人物放 `assets/images/home/camera-people/`，放进去就会自动出现 |

@@ -17,7 +17,7 @@ home: true
 <div class="rd"><img src="{{ h.hobbies_photo | relative_url }}" alt="{{ h.hobbies_photo_alt }}"><p>{{ h.hobbies }}</p></div>
 <div class="t in"><h4>My research interests</h4><ul>{% for i in h.interests %}<li>{{ i }}</li>{% endfor %}</ul></div>
 <figure class="cat"><img src="{{ h.small_photo | relative_url }}" alt="{{ h.small_photo_caption }}"><figcaption class="k">{{ h.small_photo_caption }}</figcaption></figure>
-<div class="t nw"><h4>News</h4><ul class="news">{% assign news = site.news | sort: "date" | reverse %}{% for n in news limit: h.show_news %}<li><time>{{ n.date | date: "%b %-d, %Y" }}</time><span>{{ n.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></li>{% endfor %}</ul></div>
+<div class="t nw"><div class="nh"><h4>News</h4><a href="{{ '/news' | relative_url }}">All news</a></div><ul class="news">{% assign news = site.news | sort: "date" | reverse %}{% for n in news limit: h.show_news %}<li><time>{{ n.date | date: "%b %-d, %Y" }}</time><span>{{ n.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></li>{% endfor %}</ul></div>
 <figure class="stg"><img src="{{ h.wide_photo | relative_url }}" alt="{{ h.wide_photo_alt }}"><figcaption>{{ h.wide_photo_caption }}</figcaption></figure>
 </div></div></section>
 
