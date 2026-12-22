@@ -2,7 +2,6 @@
 title: "Wulin Village"
 date: 2026-08-28
 group: Travel
-layout: mixed
 images:
   - /assets/images/gallery/travel/wulin/wulin-1.jpg
   - /assets/images/gallery/travel/wulin/wulin-2.jpg

@@ -2,7 +2,6 @@
 title: "Philadelphia Museum of Art"
 date: 2025-09-07
 group: Life
-layout: mixed
 images:
   - /assets/images/gallery/life/philly-art-museum/pma-1.jpg
   - /assets/images/gallery/life/philly-art-museum/pma-2.jpg

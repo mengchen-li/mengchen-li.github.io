@@ -2,7 +2,6 @@
 title: "A Day Out with a Friend"
 date: 2025-10-23
 group: Life
-layout: mixed
 images:
   - /assets/images/gallery/life/fall-meetup/meetup-1.jpg
   - /assets/images/gallery/life/fall-meetup/meetup-2.jpg

@@ -1,55 +1,20 @@
-primary_name: "Mengchen Li"
-secondary_name: ""
-navbar_name: "Mengchen Li"
+# 经历、联系方式和简历 / Contact, CV and experience
+# 改完保存、推送即可。date 可以写任意文字。
 
-positions:
-- name: M.S.Ed. Student, Education Policy | Learning Sciences and Technologies
-- name: University of Pennsylvania, Graduate School of Education
-  logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
-
-
+name: "Mengchen Li"
+name_zh: "李梦辰"
 email: "mcli@upenn.edu"
-cv_link: /assets/files/Mengchen_Li_CV_20261113.pdf
-# gscholar: ""  # This is an example, replace it with your own Google Scholar ID
 github: mengchen-li
-# twitter: ""  # Do not include the '@' symbol
-# wechat_qrcode: /assets/images/etc/wechat.jpg
-# wechat_prompt: >-
-#   Please tell me your <strong>name</strong> and <strong>affiliation</strong> (current or past) when adding my wechat. Thanks!
-# linkedin: your-linked-in-id
-# orcid: 0000-0000-0000-0000
-
-short_bio_text_justify: false
-short_bio: >-
-  <p>I am an M.S.Ed. student at the University of Pennsylvania, double majoring in
-  Education Policy and in Learning Sciences and Technologies. With a background in
-  linguistics, I study how artificial intelligence can support both learners and teachers.
-  My research interests include:</p>
-  <ul>
-    <li>Artificial intelligence in education</li>
-    <li>Technology-enhanced language learning</li>
-    <li>AI literacy</li>
-    <li>Teacher education</li>
-  </ul>
-  
-
-
-portrait_url: /assets/images/photos/mengchen-portrait.jpg
-# portrait_caption: >-
-#  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
-
+cv_link: /assets/files/Mengchen_Li_CV_20261113.pdf   # 换新简历：把 PDF 放进 assets/files，再改这一行
 
 education:
 - name: University of Pennsylvania
-  logo: /assets/images/badges/Big-Upenn.png
   position: M.S.Ed in Education Policy and Learning Sciences and Technologies
   date: Jul. 2025 - present
 - name: Renmin University of China
-  logo: /assets/images/badges/RUC.png
   position: B.A. in English (Linguistics)
   date: Sept. 2021 - Jun. 2025
 - name: Yale University, Summer School
-  logo: /assets/images/badges/Yale.png
   position: "Summer courses: Education and Empire (A) & Writing Seminars I (A)"
   date: Jul. 2023 - Aug. 2023
 
@@ -106,22 +71,3 @@ awards:
 - name: Outstanding Volunteer Award, RUC
 - name: Everlasting Friendship Scholarship, RUC
 - name: Academic Excellence Scholarship, RUC
-
-
-
-
-
-
-
-
-
-
-
-
-# awards:
-# - name: Award Name 2
-#  date: 2024
-# - name: Award Name 1 
-#  date: 2021
-# - name: A quick brown fox jumps over the lazy dog and runs away award
-#  date: 2021

@@ -2,7 +2,6 @@
 title: "South Street"
 date: 2025-09-27
 group: Life
-layout: mixed
 images:
   - /assets/images/gallery/life/south-street/southst-1.jpg
   - /assets/images/gallery/life/south-street/southst-2.jpg

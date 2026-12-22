@@ -2,6 +2,8 @@
 layout: post
 title: "A Letter To My Future Lover"
 date: 2025-11-08
+excerpt: >-
+  Before I even know your name, I've already caught glimpses of your shadow in the seams of everyday life. Sometimes the evening breeze is so impossibly light, and I suddenly think: if you were here beside me, you would probably speak to me in that same gentle tone.
 ---
 
 **A Letter To You, in the Future**

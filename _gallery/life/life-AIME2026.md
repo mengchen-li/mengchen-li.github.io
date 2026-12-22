@@ -2,7 +2,6 @@
 title: "AIME-Con 2026"
 date: 2026-10-07
 group: Life
-layout: mixed
 images:
   - /assets/images/gallery/life/AIME2026/aime-1.jpg
   - /assets/images/gallery/life/AIME2026/aime-2.jpg

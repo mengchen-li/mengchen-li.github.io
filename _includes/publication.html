@@ -1,0 +1,8 @@
+{%- assign p = include.item -%}
+{%- assign text = p.abstract -%}{%- if include.short and p.summary -%}{%- assign text = p.summary -%}{%- endif -%}
+{%- assign equal = false -%}
+<article class="pub"><h3>{% if p.paper_url %}<a href="{{ p.paper_url }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}</h3>
+<p class="au">{% for a in p.authors %}{% assign n = a | remove: "*" | remove: "#" %}{% if a contains "*" %}{% assign equal = true %}{% endif %}{% if n == site.data.profile.name %}<b>{{ n }}{% if a contains "*" %}*{% endif %}</b>{% else %}{{ n }}{% if a contains "*" %}*{% endif %}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% if equal %} <span class="eq">* equal contribution</span>{% endif %}</p>
+<p class="ven">{{ p.pub | escape }}{% if p.pub_date and p.pub_date != "" %}, {{ p.pub_date }}{% endif %} ({{ p.date | date: "%Y" }})</p>
+{% if text %}<p class="ab">{{ text | remove: "(* Co-first authors.)" | strip | escape }}</p>{% endif %}
+<div class="lks">{% if p.paper_url %}{% if p.paper_url contains "aclanthology" %}<a class="lk" href="{{ p.paper_url }}">ACL Anthology</a><a class="lk" href="{{ p.paper_url | append: '|' | replace: '/|', '.pdf' | replace: '|', '.pdf' }}">PDF</a>{% elsif p.paper_url contains "doi.org" %}<a class="lk" href="{{ p.paper_url }}">DOI</a>{% else %}<a class="lk" href="{{ p.paper_url }}">Paper</a>{% endif %}{% endif %}{% include links.html item=p %}</div></article>

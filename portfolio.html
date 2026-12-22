@@ -1,34 +1,13 @@
 ---
 layout: default
 title: Portfolio
-navbar_title: Portfolio
-container_class: container-xl
+nav: Portfolio
 ---
-
-<div class="row mt-4">
-    <div class="col">
-        <h1>Academic Portfolio</h1>
-        <p class="text-muted">Selected coursework, research projects, and academic writing.</p>
-    </div>
+<div class="top"><div class="w"><h1>Portfolio</h1><p class="lead">Learning tools, data mining, research designs and policy analysis.</p></div></div>
+<div class="w body">
+{% assign items = site.portfolio | sort: "date" | reverse %}{% assign last = "" %}
+{% for x in items %}{% assign m = x.date | date: "%-m" | plus: 0 %}{% if m <= 5 %}{% assign s = "Spring" %}{% elsif m <= 8 %}{% assign s = "Summer" %}{% else %}{% assign s = "Fall" %}{% endif %}{% capture term %}{{ s }} {{ x.date | date: "%Y" }}{% endcapture %}
+{% if term != last %}{% unless forloop.first %}</div></section>{% endunless %}<section class="term"><h2 class="yh">{{ term }}</h2><div class="pcs">{% assign last = term %}{% endif %}
+<article class="pc"><span class="cat">{{ x.category | escape }}</span><h3>{{ x.title | escape }}</h3><p>{{ x.description | escape }}</p><div class="lks">{% include links.html item=x %}</div></article>
+{% if forloop.last %}</div></section>{% endif %}{% endfor %}
 </div>
-
-{% assign items = site.portfolio | sort: "date" | reverse %}
-
-{% for item in items %}
-<div class="row mt-4">
-    <div class="col">
-        <div class="card border-0 shadow-sm bg-white">
-            <div class="card-body p-4">
-                <h4>{{ item.title }}</h4>
-                <p class="text-muted small mb-2">{{ item.date | date: "%B %Y" }} | {{ item.category }}</p>
-                <p>{{ item.description }}</p>
-                {% if item.pdf %}
-                <a href="{{ item.pdf | relative_url }}" target="_blank" class="btn btn-sm btn-outline-primary">
-                    <i class="fas fa-file-alt"></i> View Full Text
-                </a>
-                {% endif %}
-            </div>
-        </div>
-    </div>
-</div>
-{% endfor %}

@@ -1,39 +1,39 @@
 ---
 layout: default
-title : Homepage
-navbar_title: Home
+title: Home
+nav: Home
+home: true
 ---
+{% assign h = site.data.home %}{% assign me = site.data.profile %}{% assign cv = me.cv_link | relative_url %}{% capture gh %}https://github.com/{{ me.github }}{% endcapture %}
+{% assign nm = me.name | split: " " %}
+<section class="open" id="open"><h1 class="nm" aria-label="{{ me.name }}">{% for n in nm %}<span aria-hidden="true">{{ n }}</span>{% endfor %}</h1>
+<div class="who"><b>{{ h.tagline }}</b>{{ h.intro }}<div><a href="{{ cv }}">CV (PDF)</a><a href="{{ gh }}">GitHub</a><a href="#contact">Email</a></div></div>
+<div class="me"><img src="{{ '/assets/images/home/me.webp' | relative_url }}" width="2160" height="1306" fetchpriority="high" alt="Mengchen Li leaning on a railing, a camera around her neck and a University of Pennsylvania tote bag on her arm"><button class="cam" type="button" aria-label="Press the camera to take a picture"></button><span class="hint" aria-hidden="true">Press the camera<svg viewBox="0 0 64 26" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4c14 16 32 18 54 13M49 9l9 8-10 6"/></svg></span></div><div class="flash"></div>
+{% comment %} Every photograph in camera-scenery and camera-people joins the camera by itself. {% endcomment %}
+<div class="stock" hidden>{% for f in site.static_files %}{% if f.path contains "/assets/images/home/camera-scenery/" %}<img data-src="{{ f.path | relative_url }}" alt="">{% elsif f.path contains "/assets/images/home/camera-people/" %}<img data-src="{{ f.path | relative_url }}" data-p alt="">{% endif %}{% endfor %}</div></section>
 
-<div class="row">
-    <div class="col-lg-3 col-md-4">
-        {% include widgets/profile_card_mini.html %}
-    </div>
-    <div class="col-lg-9 col-md-8">
+<section class="pad" id="about"><div class="w"><div class="mix">
+<div class="t bio">{% for p in h.about %}<p>{{ p }}</p>{% endfor %}</div>
+<div class="rd"><img src="{{ h.hobbies_photo | relative_url }}" alt="{{ h.hobbies_photo_alt }}"><p>{{ h.hobbies }}</p></div>
+<div class="t in"><h4>My research interests</h4><ul>{% for i in h.interests %}<li>{{ i }}</li>{% endfor %}</ul></div>
+<figure class="cat"><img src="{{ h.small_photo | relative_url }}" alt="{{ h.small_photo_caption }}"><figcaption class="k">{{ h.small_photo_caption }}</figcaption></figure>
+<div class="t nw"><h4>News</h4><ul class="news">{% assign news = site.news | sort: "date" | reverse %}{% for n in news limit: h.show_news %}<li><time>{{ n.date | date: "%b %-d, %Y" }}</time><span>{{ n.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></li>{% endfor %}</ul></div>
+<figure class="stg"><img src="{{ h.wide_photo | relative_url }}" alt="{{ h.wide_photo_alt }}"><figcaption>{{ h.wide_photo_caption }}</figcaption></figure>
+</div></div></section>
 
-        {% include widgets/profile_card_bio_only.html %}
+<section class="w" style="padding-bottom:clamp(72px,9vw,128px)"><div class="hd"><h2>Selected publications</h2><a href="{{ '/publications' | relative_url }}">All publications</a></div>{% assign pubs = site.publications | where: "selected", true | sort: "date" | reverse %}{% for p in pubs limit: h.show_publications %}{% include publication.html item=p short=true %}{% endfor %}</section>
 
-        <!-- Debugging widgets -->
-        {% include widgets/debug_repo_name.html %}
-        {% include widgets/debug_url.html %}
+<section class="w" style="padding-bottom:clamp(80px,9vw,130px)"><div class="hd"><h2>Selected projects</h2><a href="{{ '/portfolio' | relative_url }}">Whole portfolio</a></div>
+{% assign all = site.portfolio | sort: "date" | reverse %}{% assign feat = site.portfolio | where_exp: "x", "x.featured > 0" | sort: "featured" %}
+<div>{% for x in feat %}<article class="ft">{% if x.cover.size > 1 %}<div class="sheets">{% for c in x.cover limit: 4 %}<img src="{{ c | relative_url }}" alt="First page of paper {{ forloop.index }}" loading="lazy">{% endfor %}</div>{% else %}<figure class="shot"><img src="{{ x.cover[0] | relative_url }}" alt="{{ x.short_title | default: x.title | escape }}" loading="lazy"></figure>{% endif %}<div class="fx"><h3>{{ x.short_title | default: x.title | escape }}</h3><p>{{ x.tagline | escape }}</p><div class="lks">{% include links.html item=x %}</div></div></article>{% endfor %}</div>
+<div class="more"><h4>Also in the portfolio</h4><ul>{% for x in all %}{% unless x.featured %}<li><a href="{{ '/portfolio' | relative_url }}">{{ x.title | escape }}<span>{{ x.category | escape }}, {{ x.date | date: "%Y" }}</span></a></li>{% endunless %}{% endfor %}</ul></div></section>
 
-        {% if site.data.display.homepage.show_experience %}
-            {% include widgets/experience_card.html %}
-        {% endif %}
+<section class="sky pad" style="padding-bottom:50px"><div class="w"><div class="hd"><h2>Experience</h2><a href="{{ cv }}">CV (PDF)</a></div><div class="xp"><div>{% include rows.html title="Education" list=me.education %}{% include rows.html title="Research" list=me.research_experience %}{% include rows.html title="Teaching &amp; mentoring" list=me.teaching_experience %}</div><div>{% include rows.html title="Professional" list=me.work_experience %}{% include rows.html title="Leadership &amp; social practice" list=me.leadership %}{% include rows.html title="Volunteer" list=me.volunteer %}<div class="grp"><h4>Awards</h4><ul class="aw">{% for a in me.awards %}<li>{{ a.name | escape }}</li>{% endfor %}</ul></div></div></div></div></section>
 
-        {% if site.data.display.homepage.show_news %}
-        {% assign count_news = site.news | size %}
-        {% if count_news > 0 %}
-        {% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
-        {% endif %}
-        {% endif %}
+<section class="w pad"><div class="hd"><h2>Photographs</h2><a href="{{ '/gallery' | relative_url }}">Whole gallery</a></div><a class="one" href="{{ '/gallery' | relative_url }}"><img src="{{ h.photographs | relative_url }}" alt="{{ h.photographs_alt }}" loading="lazy"></a></section>
 
-        {% if site.data.display.homepage.show_selected_publications %}
-        {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-        {%
-        include widgets/publication_card.html
-        publications=pubs
-        title='<i class="fas fa-star"></i> Selected Publications'
-        %}
-        {% endif %}
-    </div>
-</div>
+<section class="wr pad"><div class="w"><div class="hd"><h2>Writing</h2><a href="{{ '/blog' | relative_url }}">All posts</a></div>{% assign posts = site.blog | sort: "date" | reverse %}{% for p in posts limit: h.show_posts %}{% include post_row.html item=p %}{% endfor %}</div></section>
+
+<section class="end" id="contact"><img src="{{ h.closing_photo | relative_url }}" alt="{{ h.closing_photo_alt }}" loading="lazy"><div class="w in2"><div class="a"><h2>{{ h.closing_title }}</h2><p>{{ h.closing_text }}</p><div class="mail"><a href="mailto:{{ me.email }}">{{ me.email }}</a><button id="cp" type="button" data-mail="{{ me.email }}">Copy address</button></div></div>
+<div class="lnk"><div><h4>Work</h4><a href="{{ '/publications' | relative_url }}">Publications</a><a href="{{ '/portfolio' | relative_url }}">Portfolio</a><a href="{{ cv }}">CV (PDF)</a></div><div><h4>Life</h4><a href="{{ '/blog' | relative_url }}">Blog</a><a href="{{ '/gallery' | relative_url }}">Gallery</a></div><div><h4>Elsewhere</h4><a href="{{ gh }}">GitHub</a><a href="https://cogito-learn.vercel.app/">Cogito</a><a href="https://silverpine-kappa.vercel.app/">Silver Pine</a></div></div></div>
+<div class="w fin"><span>{{ me.name }} <span lang="zh">{{ me.name_zh }}</span></span><span>Updated {{ site.time | date: "%B %Y" }}</span><a href="#main">Back to top</a></div></section>

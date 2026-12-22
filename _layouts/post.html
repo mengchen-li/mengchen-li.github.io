@@ -1,34 +1,9 @@
 ---
 layout: default
 ---
-
-<div class="row mt-4">
-    <div class="col">
-        <a href="{{ '/blog' | relative_url }}" class="text-muted mb-3 d-inline-block">
-            <i class="fas fa-arrow-left"></i> Back to Blog
-        </a>
-    </div>
+{%- assign mins = content | strip_html | number_of_words | divided_by: 230.0 | round | at_least: 1 -%}
+<article class="narrow"><a class="back" href="{{ '/blog' | relative_url }}"><svg viewBox="0 0 20 14" width="20" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1 2 7l6 6M2 7h16"/></svg>All posts</a><h1 class="pt">{{ page.title | escape }}</h1><p class="pd"><time>{{ page.date | date: "%B %-d, %Y" }}</time><span>{{ mins }} min read</span></p>
+<div class="prose">
+{{ content }}
 </div>
-
-<div class="row mt-2">
-    <div class="col">
-        <div class="card border-0 shadow-sm bg-white">
-            <div class="card-body p-5">
-                <h1 class="mb-3">{{ page.title }}</h1>
-                <p class="text-muted mb-4">{{ page.date | date: "%B %d, %Y" }}</p>
-                <hr class="mb-4">
-                <div class="blog-content">
-                    {{ content }}
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<div class="row mt-4 mb-5">
-    <div class="col">
-        <a href="{{ '/blog' | relative_url }}" class="btn btn-outline-secondary">
-            <i class="fas fa-arrow-left"></i> Back to Blog
-        </a>
-    </div>
-</div>
+<a class="back end-b" href="{{ '/blog' | relative_url }}"><svg viewBox="0 0 20 14" width="20" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1 2 7l6 6M2 7h16"/></svg>All posts</a></article>

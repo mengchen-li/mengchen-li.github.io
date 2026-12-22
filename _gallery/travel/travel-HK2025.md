@@ -2,7 +2,6 @@
 title: "HK Trip"
 date: 2025-05-21
 group: Travel
-layout: mixed
 images:
   - /assets/images/gallery/travel/HK2025/hk-1.jpg
   - /assets/images/gallery/travel/HK2025/hk-2.jpg

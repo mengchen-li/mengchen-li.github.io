@@ -2,7 +2,6 @@
 title: "Atlantic City & Cape May"
 date: 2025-08-31
 group: Travel
-layout: mixed
 images:
   - /assets/images/gallery/travel/AC-CapeMay/shore-1.jpg
   - /assets/images/gallery/travel/AC-CapeMay/shore-2.jpg

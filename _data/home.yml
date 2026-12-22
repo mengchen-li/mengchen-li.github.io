@@ -1,0 +1,40 @@
+# 首页上的文字 / Words on the homepage
+
+tagline: Education, language and AI
+intro: M.S.Ed. student in Education Policy and in Learning Sciences and Technologies, University of Pennsylvania
+description: >-
+  Mengchen Li is an M.S.Ed. student at the University of Pennsylvania who studies how artificial intelligence can support both learners and teachers.
+
+about:
+  - I am an M.S.Ed. student at the University of Pennsylvania, double majoring in Education Policy and in Learning Sciences and Technologies.
+  - With a background in linguistics, I study how artificial intelligence can support both learners and teachers.
+
+interests:
+  - Artificial intelligence in education
+  - Technology-enhanced language learning
+  - AI literacy
+  - Teacher education
+
+hobbies: Outside research, I enjoy reading, photography, building small apps with AI, and working out.
+hobbies_photo: /assets/images/home/reading.jpg
+hobbies_photo_alt: Mengchen reading in a second-hand bookshop
+
+small_photo: /assets/images/home/huoxing.jpg
+small_photo_caption: Huoxing, my cat
+
+wide_photo: /assets/images/home/aime-2026.jpg
+wide_photo_caption: Presenting our paper at AIME-Con 2026 in Pittsburgh
+wide_photo_alt: Mengchen at the podium presenting the paper at AIME-Con 2026
+
+photographs: /assets/images/home/photographs.jpg
+photographs_alt: Pink plum blossom against a red wall and grey roof tiles
+
+closing_photo: /assets/images/home/closing.jpg
+closing_photo_alt: Blue dusk over the University of Pennsylvania campus
+closing_title: Thank you for reading this far.
+closing_text: If you work on AI in education, language learning or teacher education, I would be glad to hear from you.
+
+# 首页各栏显示几条 / How many items to show
+show_news: 6
+show_publications: 3
+show_posts: 3

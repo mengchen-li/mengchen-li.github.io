@@ -2,7 +2,6 @@
 title: "Graduation at the Old Campus"
 date: 2025-06-22
 group: Life
-layout: mixed
 images:
   - /assets/images/gallery/life/RUC-old-campus/oldcampus-1.jpg
   - /assets/images/gallery/life/RUC-old-campus/oldcampus-2.jpg

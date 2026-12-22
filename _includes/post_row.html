@@ -1,0 +1,1 @@
+<a class="post" href="{{ include.item.url | relative_url }}"><time>{{ include.item.date | date: "%B %-d, %Y" }}</time><h3><span>{{ include.item.title | escape }}</span></h3><p>{{ include.item.excerpt | strip_html | newline_to_br | strip_newlines | replace: "<br />", " " | strip | truncatewords: 34, "…" }}</p></a>

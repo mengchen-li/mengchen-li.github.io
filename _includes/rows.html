@@ -1,0 +1,3 @@
+{%- if include.list and include.list.size > 0 -%}
+<div class="grp"><h4>{{ include.title }}</h4>{% for x in include.list %}<div class="row"><div><b>{{ x.name | escape }}</b><span>{{ x.position | escape }}</span></div><time>{{ x.date }}</time></div>{% endfor %}</div>
+{%- endif -%}

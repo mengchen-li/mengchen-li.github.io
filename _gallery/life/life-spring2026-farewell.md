@@ -2,7 +2,6 @@
 title: "Spring 2026 Farewells"
 date: 2026-05-14
 group: Life
-layout: mixed
 images:
   - /assets/images/gallery/life/spring2026-farewell/farewell-1.jpg
   - /assets/images/gallery/life/spring2026-farewell/farewell-2.jpg

@@ -1,0 +1,4 @@
+{%- comment -%} Buttons under a project or paper. Uses links:, pdf: and pdfs: from the front matter. {%- endcomment -%}
+{%- for l in include.item.links -%}<a class="lk" href="{% if l.url contains '://' %}{{ l.url }}{% else %}{{ l.url | relative_url }}{% endif %}">{{ l.name | escape }}</a>{%- endfor -%}
+{%- if include.item.pdf -%}<a class="lk" href="{{ include.item.pdf | relative_url }}">{{ include.item.pdf_name | default: "Full text" }}</a>{%- endif -%}
+{%- for l in include.item.pdfs -%}<a class="lk" href="{{ l.url | relative_url }}">{{ l.name | escape }}</a>{%- endfor -%}
