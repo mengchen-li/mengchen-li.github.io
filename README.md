@@ -38,6 +38,7 @@ At Penn my work has moved toward artificial intelligence in education. I study h
 
 ## Research experience
 
+- **AIED@Penn, University of Pennsylvania** · Research collaborator, Dec. 2026 – present. The project studies how graduate students experience feedback from faculty and from ChatGPT.
 - **AIED Lab, Penn GSE** · Lab member, Jan. 2026 – Oct. 2026. I worked on a project that evaluated whether small language models can tutor grade 6–8 mathematics through Socratic dialogue. The paper was published in the AIME-Con 2026 proceedings, and I presented it in Pittsburgh in October 2026.
 - **Future Science and Technology Education Base, ICEE** · Research intern, Jul. 2024 – Sept. 2024.
 
@@ -91,6 +92,7 @@ Reports and slides for these projects are on the [Portfolio](https://mengchen-li
 
 ## News
 
+- **Dec. 2026** · Joined an AIED@Penn research project on faculty and AI feedback
 - **Oct. 2026** · Presented our paper at AIME-Con 2026 in Pittsburgh
 - **Jan. 2026** · Joined the AIED Lab at Penn GSE
 - **Jan. 2026** · Admitted to the Learning Sciences and Technologies major
