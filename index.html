@@ -6,8 +6,8 @@ home: true
 ---
 {% assign h = site.data.home %}{% assign me = site.data.profile %}{% assign cv = me.cv_link | relative_url %}{% capture gh %}https://github.com/{{ me.github }}{% endcapture %}
 {% assign nm = me.name | split: " " %}
-<section class="open" id="open"><h1 class="nm" aria-label="{{ me.name }}">{% for n in nm %}<span aria-hidden="true">{{ n }}</span>{% endfor %}</h1>
-<div class="who"><b>{{ h.tagline }}</b>{{ h.intro }}<div><a href="{{ cv }}">CV (PDF)</a><a href="{{ gh }}">GitHub</a><a href="#contact">Email</a></div></div>
+<section class="open" id="open"><div class="hello"><h1 class="nm" aria-label="{{ h.greeting }} {{ me.name }}">{% if h.greeting != "" %}<small aria-hidden="true">{{ h.greeting }}</small>{% endif %}{% for n in nm %}<span aria-hidden="true">{{ n }}</span>{% endfor %}</h1>
+<div class="who"><b>{{ h.tagline }}</b>{{ h.intro }}<div><a href="{{ cv }}">CV (PDF)</a><a href="{{ gh }}">GitHub</a><a href="#contact">Email</a></div></div></div>
 <div class="me"><img src="{{ '/assets/images/home/me.webp' | relative_url }}" width="2160" height="1306" fetchpriority="high" alt="Mengchen Li leaning on a railing, a camera around her neck and a University of Pennsylvania tote bag on her arm"><button class="cam" type="button" aria-label="Press the camera to take a picture"></button><span class="hint" aria-hidden="true">Press the camera<svg viewBox="0 0 64 26" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4c14 16 32 18 54 13M49 9l9 8-10 6"/></svg></span></div><div class="flash"></div>
 {% comment %} Every photograph in camera-scenery and camera-people joins the camera by itself. {% endcomment %}
 <div class="stock" hidden>{% for f in site.static_files %}{% if f.path contains "/assets/images/home/camera-scenery/" %}<img data-src="{{ f.path | relative_url }}" alt="">{% elsif f.path contains "/assets/images/home/camera-people/" %}<img data-src="{{ f.path | relative_url }}" data-p alt="">{% endif %}{% endfor %}</div></section>

@@ -1,5 +1,6 @@
 # 首页上的文字 / Words on the homepage
 
+greeting: "Hi, I’m"   # 名字上面的小字，不想要就写成 ""
 tagline: Education, language and AI
 intro: M.S.Ed. student in Education Policy and in Learning Sciences and Technologies, University of Pennsylvania
 description: >-
