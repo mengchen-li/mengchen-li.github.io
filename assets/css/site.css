@@ -157,8 +157,7 @@ a.lk:hover{color:var(--hot)}
 .end h2{font-size:clamp(46px,6.6vw,96px);line-height:1;max-width:9em}
 .end .a>p{margin-top:20px;font-size:20px;max-width:28em;font-weight:500}
 .mail{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:22px}
-.mail span{font:560 clamp(24px,2.5vw,34px) var(--disp);font-variation-settings:"SOFT" 100}
-.mail button{border:0;background:#fff4e6;color:#471120;min-height:46px;padding:0 20px;border-radius:23px;font-weight:700;cursor:pointer}
+.mail button{border:0;background:#fff4e6;color:#471120;min-height:40px;padding:0 16px;border-radius:20px;font-size:16px;font-weight:700;cursor:pointer}
 .lnk{display:grid;grid-template-columns:repeat(3,auto);gap:20px 70px;justify-content:start}
 .lnk h4{font-size:20px;margin-bottom:6px}
 .lnk a{display:block;padding:5px 0;text-decoration:none}
@@ -239,9 +238,8 @@ header a{padding:9px 5px;font-size:15px}
 .more ul{grid-template-columns:minmax(0,1fr)}
 .one img{aspect-ratio:4/3}
 .just{gap:7px}}
-.mail a{text-decoration:none}
-.mail a:hover{text-decoration:underline;text-decoration-thickness:2px}
-.mail a{font:560 clamp(24px,2.5vw,34px) var(--disp);font-variation-settings:"SOFT" 100}
+.mail a{font-size:20px;font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.mail a:hover{text-decoration-thickness:3px}
 .site-foot{border-top:1.5px solid var(--rule);display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding-block:26px 34px;font-size:16px;color:var(--mut)}
 .site-foot a{color:var(--ink);font-weight:600}
 .skip{position:absolute;left:-999px;top:8px;z-index:50;background:var(--ink);color:var(--bg);padding:10px 16px}
