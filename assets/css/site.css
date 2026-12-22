@@ -51,8 +51,9 @@ header.s{background:var(--bg)}
 .me>img{width:100%;height:100%;max-width:none}
 .cam{position:absolute;left:25.5%;top:80%;width:14%;height:18.500%;border:0;background:none;cursor:pointer;border-radius:24px;rotate:8deg}
 .cam:hover::after,.cam:focus-visible::after{content:"";position:absolute;inset:0;border:3px solid #fff;border-radius:22px}
-.hint{position:absolute;right:81.5%;bottom:1.6%;display:flex;align-items:flex-end;gap:8px;white-space:nowrap;font:400 26px/1 "Covered By Your Grace",var(--disp);pointer-events:none}
-.hint svg{width:50px;flex:none;margin-bottom:-2px}
+.hint{position:absolute;right:81.5%;bottom:1.6%;display:flex;align-items:flex-end;gap:7px;white-space:nowrap;font:400 21px/1 "Covered By Your Grace",var(--disp);pointer-events:none}
+.hint svg{width:42px;flex:none;margin-bottom:-2px}
+.print.bye{opacity:0;transition:opacity .45s}
 .who{margin-top:clamp(12px,1.7vw,26px);width:min(36vw,470px);font-size:clamp(16px,1.25vw,19px);line-height:1.5;font-weight:500}
 .who b{font:600 1.3em/1.3 var(--disp);font-variation-settings:"SOFT" 100;display:block;margin-bottom:.35em}
 .who div{display:flex;gap:18px;margin-top:14px;font-weight:700}
@@ -215,7 +216,7 @@ p.pd{display:flex;flex-wrap:wrap;gap:4px 28px;margin:18px 0 40px;color:var(--mut
 #lb button{position:absolute;top:50%;width:54px;height:64px;margin-top:-32px;border:0;background:none;color:#fff;font-size:42px;cursor:pointer}
 #lb .p{left:4px}
 #lb .n{right:4px}
-@media(max-width:1000px){.hint{font-size:20px}
+@media(max-width:1000px){.hint{font-size:19px}
 .hint svg{width:46px}}
 @media(max-width:819px){.gt time.lg{grid-column:1/-1}
 header nav{padding:6px 10px;justify-content:space-between;gap:0}
@@ -228,7 +229,7 @@ header a{padding:9px 5px;font-size:15px}
 .nm small{font-size:.4em}
 .who{margin-top:14px;width:auto;padding:0 20px;font-size:16px}
 .me{position:relative;left:50%;height:auto;width:205vw;max-width:1000px;margin-top:22px}
-.hint{right:auto;left:16.5%;bottom:auto;top:14%;font-size:23px;text-align:left;white-space:normal;width:4.2em}
+.hint{right:auto;left:16.5%;bottom:auto;top:14%;font-size:20px;text-align:left;white-space:normal;width:4.2em}
 .hint svg{display:none}
 .pile{left:16%;top:39%;width:19%}
 .mix>*{grid-column:span 12!important}

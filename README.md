@@ -38,7 +38,7 @@ At Penn my work has moved toward artificial intelligence in education. I study h
 
 ## Research experience
 
-- **AIED Lab, Penn GSE** · Lab member, Jan. 2026 – present. I work on a project that evaluates whether small language models can tutor grade 6–8 mathematics through Socratic dialogue. The paper was published in the AIME-Con 2026 proceedings, and I presented it in Pittsburgh in October 2026.
+- **AIED Lab, Penn GSE** · Lab member, Jan. 2026 – Oct. 2026. I worked on a project that evaluated whether small language models can tutor grade 6–8 mathematics through Socratic dialogue. The paper was published in the AIME-Con 2026 proceedings, and I presented it in Pittsburgh in October 2026.
 - **Future Science and Technology Education Base, ICEE** · Research intern, Jul. 2024 – Sept. 2024.
 
 ## Selected publications

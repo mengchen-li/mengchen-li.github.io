@@ -8,17 +8,16 @@ let k=0;$$('.nm span').forEach(s=>s.innerHTML=[...s.textContent].map(c=>`<i styl
 if(fine&&!calm)open.addEventListener('pointermove',e=>L.forEach(i=>{const b=i.getBoundingClientRect(),dx=b.left+b.width/2-e.clientX,dy=b.top+b.height/2-e.clientY,d=Math.hypot(dx,dy),f=Math.max(0,1-d/(innerWidth*.13));i.style.translate=`0 ${-f*innerWidth*.018}px`;i.style.rotate=`${f*(dx>0?7:-7)}deg`;i.style.color=f>.45?'var(--hot)':''}));open.addEventListener('pointerleave',()=>L.forEach(i=>i.style.translate=i.style.rotate=i.style.color=''));
 /* a press sends a wave through the name */
 if(!calm)$('.nm').addEventListener('click',()=>L.forEach((i,n)=>i.animate([{transform:'none'},{transform:'translateY(-.22em) rotate(-7deg)',color:'var(--hot)'},{transform:'none'}],{duration:520,delay:n*45,easing:'ease-in-out'})));
-/* camera: prints are tossed loosely along the railing beside it, now left, now right */
-let shots=0,wait=4+(Math.random()<.5);const piles=[[],[]],seen=[],stock=$$('.stock img'),pile=$('.pile'),cam=$('.cam');
+/* camera: prints land side by side on the railing, left ones leaning left, right ones leaning right; one on each side */
+let shots=0,wait=3+(Math.random()<.5);const piles=[[],[]],seen=[],stock=$$('.stock img'),pile=$('.pile'),cam=$('.cam');
 const draw=P=>{const k=wait>0?0:1;wait=k?3+(Math.random()<.5):wait-1;if(!piles[k].length)piles[k]=P.filter(x=>('p'in x.dataset)==k).map(x=>[seen.slice(-8).includes(x)?1:0,Math.random(),x]).sort((a,b)=>b[0]-a[0]||a[1]-b[1]).map(x=>x[2]);const s=piles[k].pop();seen.push(s);return s};
-const wide=[[0,-3,6],[-60,24,-8],[-27,4,4],[4,12,-6],[-68,31,8],[-20,-8,-5],[-46,17,10],[5,5,-10]],small=[[-4,2,-7],[128,-6,6],[60,2,-4],[6,-8,8],[116,3,-8],[34,4,5]],bit=n=>(Math.random()-.5)*n;
-const put=s=>{const L8=innerWidth<820?small:wide,sp=innerWidth>=820&&innerWidth<1000?.5:1;let [x,y,r]=L8[shots%L8.length];x=x*sp+bit(8);y=y*sp+bit(5);r+=bit(5);const c=cam.getBoundingClientRect();shots++;const p=document.createElement('figure');p.className='print';p.innerHTML='<img alt="">';p.firstChild.src=s.src;p.style.cssText=`margin:${y}% 0 0;left:${x}%;rotate:${r}deg;z-index:${shots}`;pile.append(p);
-const q=p.getBoundingClientRect();if(!calm)p.animate([{translate:`${c.left+c.width/2-q.left-q.width/2}px ${c.top-q.top-20}px`,scale:.25,rotate:`${r>0?-70:70}deg`,opacity:0},{opacity:1,offset:.25},{translate:'0 0',scale:1}],{duration:750,easing:'cubic-bezier(.2,.9,.3,1.12)'});const all=$$('.print');if(all.length>8)all[0].remove();
+const wide=[[-67,22,-6],[2,2,6]],small=[[-5,-2,-6],[128,-6,6]];
+const put=s=>{const L8=innerWidth<820?small:wide,sp=innerWidth>=820&&innerWidth<1000?.8:1;let [x,y,r]=L8[shots%L8.length];x*=sp;const c=cam.getBoundingClientRect();shots++;const p=document.createElement('figure');p.className='print';p.innerHTML='<img alt="">';p.firstChild.src=s.src;p.style.cssText=`margin:${y}% 0 0;left:${x}%;rotate:${r}deg;z-index:${shots}`;pile.append(p);
+const q=p.getBoundingClientRect();if(!calm)p.animate([{translate:`${c.left+c.width/2-q.left-q.width/2}px ${c.top-q.top-20}px`,scale:.25,rotate:'20deg',opacity:0},{opacity:1,offset:.25},{translate:'0 0',scale:1}],{duration:750,easing:'cubic-bezier(.2,.9,.3,1.12)'});const all=$$('.print:not(.bye)');if(all.length>2){const o=all[0];o.classList.add('bye');setTimeout(()=>o.remove(),calm?0:500)}
 let sx,sy,ox=0,oy=0;p.addEventListener('pointerdown',v=>{p.setPointerCapture(v.pointerId);sx=v.clientX-ox;sy=v.clientY-oy;p.onpointermove=m=>{ox=m.clientX-sx;oy=m.clientY-sy;p.style.translate=`${ox}px ${oy}px`}});['pointerup','pointercancel'].forEach(n=>p.addEventListener(n,()=>p.onpointermove=null))};
 cam.addEventListener('click',()=>{const P=stock.filter(i=>i.naturalWidth);if(!P.length)return;const o=open.getBoundingClientRect(),c=cam.getBoundingClientRect(),f=$('.flash');f.style.setProperty('--fx',(c.left+c.width/2-o.left)+'px');f.style.setProperty('--fy',(c.top+c.height/2-o.top)+'px');f.classList.remove('go');f.offsetWidth;f.classList.add('go');put(draw(P))});
-/* two prints are already there when the page opens; the rest load after the page itself */
-const load=()=>stock.forEach(x=>{x.src||=x.dataset.src});document.readyState==='complete'?load():addEventListener('load',load);
-[0,1].forEach(async n=>{const s=draw(stock);s.src=s.dataset.src;try{await s.decode()}catch{return}setTimeout(()=>put(s),calm?0:650+n*420)})}
+/* the photographs load after the page itself */
+const load=()=>stock.forEach(x=>{x.src||=x.dataset.src});document.readyState==='complete'?load():addEventListener('load',load);cam.addEventListener('pointerenter',load,{once:true})}
 
 /* screenshots tilt a little */
 if(fine&&!calm)$$('.shot').forEach(s=>{s.addEventListener('pointermove',e=>{const b=s.getBoundingClientRect();s.style.transform=`perspective(1100px) rotateY(${((e.clientX-b.left)/b.width-.5)*9}deg) rotateX(${(.5-(e.clientY-b.top)/b.height)*7}deg) scale(1.015)`});s.addEventListener('pointerleave',()=>s.style.transform='')});
